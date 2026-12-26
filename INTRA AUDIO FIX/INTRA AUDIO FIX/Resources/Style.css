@@ -1,0 +1,73 @@
+:root {
+    color-scheme: dark;
+    font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+    background: #10241f;
+    color: #e7f4ed;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+main {
+    max-width: 520px;
+    margin: auto;
+    padding: 18px 24px;
+    text-align: center;
+}
+.logo { width: 82px; height: 82px; }
+h1 {
+    font-size: 25px;
+    letter-spacing: 1.5px;
+    margin: 8px 0 4px;
+}
+.brand {
+    font-size: 11px;
+    color: #8dbba8;
+    letter-spacing: .5px;
+}
+p {
+    font-size: 13px;
+    line-height: 1.5;
+    color: #d6e5de;
+    margin: 14px 0;
+}
+#status {
+    font-size: 13px;
+    font-weight: 600;
+    margin: 12px 0;
+}
+#status[data-state="on"] { color: #57e5ac; }
+#status[data-state="off"] { color: #ffb86b; }
+#status[data-state="unknown"] { color: #a7b9b1; }
+button {
+    border: 1px solid #438e72;
+    border-radius: 8px;
+    background: #246b51;
+    color: white;
+    padding: 9px 16px;
+    font: inherit;
+    font-size: 13px;
+    cursor: pointer;
+}
+button:hover { background: #328564; }
+#settings { width: 100%; }
+.secondary {
+    background: transparent;
+    border: 0;
+    color: #8dbba8;
+    font-size: 11px;
+}
+footer {
+    border-top: 1px solid #29483d;
+    padding-top: 10px;
+    color: #8dbba8;
+    font-size: 10px;
+}
+.languages { margin-top: 8px; }
+.languages button {
+    background: transparent;
+    font-size: 10px;
+    padding: 3px 9px;
+}
+.languages button.active {
+    background: #246b51;
+    color: white;
+}

@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it."
+title: "INTRA AUDIO FIX"
+type: software
+authors:
+  - family-names: Snopek
+    given-names: Norbert
+    orcid: "https://orcid.org/0009-0002-5919-5802"
+version: "1.1.0"
+license: MIT
+repository-code: "https://github.com/INTRA-AI-LABS/intra-audio-fix"
+keywords:
+  - WebRTC
+  - Safari
+  - audio capture
+  - echo cancellation
+  - microphone latency
+  - ChatGPT
