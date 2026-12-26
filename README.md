@@ -1,5 +1,7 @@
 # INTRA AUDIO FIX
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25661100.svg)](https://doi.org/10.5281/zenodo.25661100)
+
 **INTRA AI LAB — Research & Technology**
 
 A lightweight Safari Web Extension addressing microphone
@@ -51,7 +53,7 @@ ORCID: https://orcid.org/0009-0002-5919-5802
 
 Please use the citation metadata in CITATION.cff.
 
-A permanent Zenodo DOI is planned.
+Zenodo DOI: https://doi.org/10.5281/zenodo.25661100
 
 ## License
 

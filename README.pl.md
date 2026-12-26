@@ -1,5 +1,7 @@
 # INTRA AUDIO FIX
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25661100.svg)](https://doi.org/10.5281/zenodo.25661100)
+
 **INTRA AI LAB — Research & Technology**
 
 Lekkie rozszerzenie Safari ograniczające problem
